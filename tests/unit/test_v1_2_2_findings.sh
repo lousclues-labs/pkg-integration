@@ -121,7 +121,7 @@ if grep -qE '^defaults:' "$yml"; then
     assert_eq "$bash_default" "1" "workflow template sets defaults.run.shell: bash"
 else
     source_count=$(grep -cE '^\s*source ' "$yml" || true)
-    assert_eq "$source_count" "0" "no `source` left without a bash default"
+    assert_eq "$source_count" "0" 'no `source` left without a bash default'
 fi
 
 # --- Finding #6: install steps clear doc/man exclusions ---
