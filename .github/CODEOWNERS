@@ -2,9 +2,7 @@
 #
 # pkg-framework CODEOWNERS.
 #
-# Every path in this repo requires review from an owner before merge.
-# Branch protection on `main` enforces this rule (configured at the
-# repo settings level).
+# There is no branch protection; the single maintainer commits to main.
 #
 # Single line on purpose: this is a small framework with one
 # maintainer. As contributors come on board, narrow the scopes here

@@ -439,8 +439,8 @@ root for vigil and other consumers.
   human tag in a trailing comment. Floating tags
   (`actions/checkout@v4`, `softprops/action-gh-release@v2`) are
   gone. Re-tagged releases of those actions can no longer change
-  what runs in our pipelines without a CODEOWNER review of the new
-  sha.
+  what runs in our pipelines; changing a pin takes a repository
+  change.
 - `install.sh` defaults to the latest published release tag (via
   `git ls-remote --tags --sort=-v:refname`), not `main`. A
   curl-piped installer that defaulted to a moving branch was the
@@ -470,8 +470,8 @@ root for vigil and other consumers.
   sidecar, sha-pinned actions, latest-tag default in the
   installer), and the known gaps (no build provenance yet, no
   reproducible-build cross-verifier yet).
-- `.github/CODEOWNERS`. Single line, `* @lousclues`. Required
-  reviewer for every path; pairs with branch protection on `main`.
+- `.github/CODEOWNERS`. Single line, `* @lousclues`, naming the
+  owner of every path without requiring review.
 
 ### Tracked follow-ups (not in this PR)
 
